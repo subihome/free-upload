@@ -1,0 +1,19 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+pydantic-settings>=2.2
+
+# Video / image processing
+opencv-python-headless>=4.9
+numpy>=1.26
+ffmpeg-python>=0.2
+
+# OCR for watermark/subtitle text detection
+easyocr>=1.7
+
+# Speech-to-text -> SRT
+faster-whisper>=1.0
+
+# Optional GPU-grade inpainting; enable manually if you have CUDA + a model:
+#   pip install simple-lama-inpainting
